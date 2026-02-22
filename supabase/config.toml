@@ -1,0 +1,28 @@
+project_id = "bwgrvzpxpogdnxnnvqge"
+
+[functions.chat]
+verify_jwt = false
+
+[functions.analyze-bill]
+verify_jwt = false
+
+[functions.ai-onboarding]
+verify_jwt = false
+
+[functions.ai-energy-insights]
+verify_jwt = false
+
+[functions.ai-smart-notifications]
+verify_jwt = false
+
+[functions.ai-housing-comparator]
+verify_jwt = false
+
+[functions.ai-admin-insights]
+verify_jwt = false
+
+[functions.ai-admin-report]
+verify_jwt = false
+
+[functions.ai-audit-questions]
+verify_jwt = false
